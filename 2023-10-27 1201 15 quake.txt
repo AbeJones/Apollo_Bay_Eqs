@@ -1,0 +1,49 @@
+EARTHQUAKE LOCATION                          Printed on 2023-11-17 0548 UTC
+
+EQ Date UTC:    2023-10-27 1201 15.30 ±  0.06
+EQ Date Local:  2023-10-27 1201 15.30 ±  0.06
+Place:          WNW of Apollo Bay
+Magnitude:      MLv 0.5
+
+Longitude:  143.53795  ±    0.381 km
+Latitude:   -38.72963  ±    0.219 km
+Depth:        8.88  ±    0.31 km
+ (Constrained)
+
+Arrivals:   8/8                 StdDev:  0.042    Sites:    5/5
+Nearest:      4.1 km (ABM4Y)     Gap:    130.4°    Quality:  M   Accuracy:   B
+SemiMajor:  0.0000 km           SemiMinor: 0.0000 km   Azimuth: 0.0000°
+
+Run:      UoM    1               Run by: AJ        Run Date: 2023-11-17 0547 UTC
+                            Earth Model: Vic5A   
+
+ARRIVAL DATA
+Active Arrivals: 8
+site  phase     time             wt   calc  residual    dist  travTime  res/tt azim depart   AoI 
+ABM4Y   i+P  1201 17.03 ±  0.0  4.0   17.06    -0.02     4.12    1.73   -1.322 217° 63.45° 153.45°
+ABM4Y    iS  1201 18.21 ±  0.0  4.0   18.22    -0.01     4.12    2.91   -0.224 217° 63.72° 153.72°
+ABM5Y   i+P  1201 17.31 ±  0.0  4.0   17.28     0.03     6.26    2.01    1.547  87° 52.90° 142.90°
+ABM5Y     S  1201 18.60 ±  0.0  2.9   18.59     0.01     6.26    3.30    0.289  87° 53.30° 143.30°
+ABM3Y    eP  1201 17.68 ±  0.0  1.0   17.54     0.14     8.69    2.38    5.988 273° 42.58° 132.58°
+ABM2Y   i+P  1201 17.91 ±  0.0  3.9   17.94    -0.02    11.35    2.61   -0.884  21° 35.24° 125.24°
+ABM2Y     S  1201 19.67 ±  0.0  2.9   19.68    -0.01    11.35    4.36   -0.295  21° 35.84° 125.84°
+ABM1Y     S  1201 20.19 ±  0.0  1.0   19.97     0.23    12.62    4.89    4.631 307° 32.45° 122.45°
+
+MAGNITUDE DATA
+MLv             peak(um)     dist
+MLv 0.4 ABM3Y     0.018        8.69
+MLv 0.4 ABM2Y     0.016       11.35
+MLv 0.6 ABM1Y     0.021       12.62
+
+Mean:               0.47
+Standard Deviation: 0.10
+Standard Error:     0.06
+Num values:         3
+
+MLv=log(A*2080)+log(D)+0.00301*D+0.7
+
+Assign:  MLv 0.5  UoM
+
+Imax:       1
+Comment:    not confident on 2 picks
+

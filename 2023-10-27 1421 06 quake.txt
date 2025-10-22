@@ -1,0 +1,50 @@
+EARTHQUAKE LOCATION                          Printed on 2023-11-17 0115 UTC
+
+EQ Date UTC:    2023-10-27 1421 06.58 ±  0.03
+EQ Date Local:  2023-10-27 1421 06.58 ±  0.03
+Place:          WNW of Apollo Bay
+Magnitude:      MLv 0.9
+
+Longitude:  143.53427  ±    0.200 km
+Latitude:   -38.71642  ±    0.204 km
+Depth:        8.59  ±    0.22 km
+ (Constrained)
+
+Arrivals:  10/10                StdDev:  0.034    Sites:    5/5
+Nearest:      5.2 km (ABM4Y)     Gap:    104.9°    Quality:  M   Accuracy:   A
+SemiMajor:  0.0000 km           SemiMinor: 0.0000 km   Azimuth: 0.0000°
+
+Run:      UoM    1               Run by: AJ        Run Date: 2023-11-17 0113 UTC
+                            Earth Model: Vic5A   
+
+ARRIVAL DATA
+Active Arrivals: 10
+site  phase     time             wt   calc  residual    dist  travTime  res/tt azim depart   AoI 
+ABM4Y   i-P  1421 08.35 ±  0.0  4.0    8.38    -0.03     5.21    1.77   -1.577 205° 56.53° 146.53°
+ABM4Y    iS  1421 09.56 ±  0.0  4.0    9.58    -0.01     5.21    2.98   -0.463 205° 56.89° 146.89°
+ABM5Y   i+P  1421 08.60 ±  0.0  4.0    8.56     0.04     6.68    2.02    1.797 100° 49.94° 139.94°
+ABM5Y    iS  1421 09.88 ±  0.0  4.0    9.88     0.01     6.68    3.31    0.318 100° 50.39° 140.39°
+ABM3Y   i+P  1421 08.76 ±  0.0  4.0    8.75     0.02     8.40    2.19    0.990 263° 42.50° 132.50°
+ABM3Y    eS  1421 10.17 ±  0.0  1.5   10.18    -0.00     8.40    3.60   -0.059 263° 43.02° 133.02°
+ABM2Y   i+P  1421 08.98 ±  0.0  3.9    9.02    -0.04    10.13    2.40   -1.642  25° 37.70° 127.70°
+ABM2Y    iS  1421 10.63 ±  0.0  3.9   10.64    -0.00    10.13    4.06   -0.008  25° 38.30° 128.30°
+ABM1Y     P  1421 09.23 ±  0.0  1.0    9.20     0.03    11.52    2.66    1.285 302° 33.53° 123.53°
+ABM1Y     S  1421 11.12 ±  0.0  1.0   10.94     0.18    11.52    4.55    4.026 302° 34.15° 124.15°
+
+MAGNITUDE DATA
+MLv             peak(um)     dist
+MLv 0.6 ABM3Y     0.028        8.40
+MLv 1.1 ABM2Y     0.076       10.13
+MLv 1.1 ABM1Y     0.077       11.52
+
+Mean:               0.92
+Standard Deviation: 0.29
+Standard Error:     0.17
+Num values:         3
+
+MLv=log(A*2080)+log(D)+0.00301*D+0.7
+
+Assign:  MLv 0.9  UoM
+
+Imax:       1
+

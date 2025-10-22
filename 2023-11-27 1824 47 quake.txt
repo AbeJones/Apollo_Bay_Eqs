@@ -1,0 +1,50 @@
+EARTHQUAKE LOCATION                          Printed on 2023-12-14 0354 UTC
+
+EQ Date UTC:    2023-11-27 1824 47.64 ±  0.06
+EQ Date Local:  2023-11-27 1824 47.64 ±  0.06
+Place:          West of Apollo Bay
+Magnitude:      MLv 1.1
+
+Longitude:  143.54849  ±    0.315 km
+Latitude:   -38.72628  ±    0.260 km
+Depth:        8.69  ±    0.33 km
+ (Constrained)
+
+Arrivals:   8/8                 StdDev:  0.033    Sites:    4/4
+Nearest:      5.0 km (ABM4Y)     Gap:    132.6°    Quality:  M   Accuracy:   A
+SemiMajor:  0.0000 km           SemiMinor: 0.0000 km   Azimuth: 0.0000°
+
+Run:      UoM    1               Run by: AJ        Run Date: 2023-12-14 0352 UTC
+                            Earth Model: Vic5A   
+
+ARRIVAL DATA
+Active Arrivals: 8
+site  phase     time             wt   calc  residual    dist  travTime  res/tt azim depart   AoI 
+ABM4Y   i+P  1824 49.43 ±  0.0  4.0   49.45    -0.01     5.00    1.79   -0.687 223° 57.99° 147.99°
+ABM4Y    iS  1824 50.61 ±  0.0  4.0   50.64    -0.02     5.00    2.97   -0.636 223° 58.33° 148.33°
+ABM5Y   i+P  1824 49.53 ±  0.0  4.0   49.51     0.02     5.34    1.89    1.132  90° 56.78° 146.78°
+ABM5Y    iS  1824 50.76 ±  0.0  4.0   50.75     0.02     5.34    3.12    0.638  90° 57.15° 147.15°
+ABM2Y   i+P  1824 50.12 ±  0.0  3.9   50.18    -0.05    10.69    2.47   -2.155  17° 36.38° 126.38°
+ABM2Y    iS  1824 51.85 ±  0.0  3.9   51.85     0.00    10.69    4.20    0.035  17° 36.98° 126.98°
+ABM1Y   i-P  1824 50.55 ±  0.0  4.0   50.51     0.04    13.16    2.90    1.298 303° 29.86° 119.86°
+ABM1Y     S  1824 52.50 ±  0.0  1.0   52.41     0.09    13.16    4.85    1.837 303° 30.48° 120.48°
+
+MAGNITUDE DATA
+MLv             peak(um)     dist
+MLv 1.1 ABM5Y     0.110        5.34
+MLv 0.7 ABM3Y     0.036        9.59
+MLv 1.1 ABM2Y     0.086       10.69
+MLv 1.3 ABM1Y     0.103       13.16
+
+Mean:               1.06
+Standard Deviation: 0.23
+Standard Error:     0.12
+Num values:         4
+
+MLv=log(A*2080)+log(D)+0.00301*D+0.7
+
+Assign:  MLv 1.1  UoM
+
+Imax:       1
+Comment:    ABM3Y not used, but signal is there, just hard to interpret
+

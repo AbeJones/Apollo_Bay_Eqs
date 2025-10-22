@@ -1,0 +1,48 @@
+EARTHQUAKE LOCATION                          Printed on 2023-11-16 0517 UTC
+
+EQ Date UTC:    2023-11-02 0510 56.61 ±  0.05
+EQ Date Local:  2023-11-02 0510 56.61 ±  0.05
+Place:          NW of Apollo Bay
+Magnitude:      MLv 1.7
+
+Longitude:  143.55013  ±    0.131 km
+Latitude:   -38.71247  ±    0.176 km
+Depth:        9.09  ±    0.26 km
+ (Constrained)
+
+Arrivals:  10/10                StdDev:  0.039    Sites:    5/5
+Nearest:      5.4 km (ABM5Y)     Gap:    107.5°    Quality:  M   Accuracy:   A
+SemiMajor:  0.0000 km           SemiMinor: 0.0000 km   Azimuth: 0.0000°
+
+Run:      UoM    1               Run by: AJ        Run Date: 2023-11-16 0127 UTC
+                            Earth Model: Custom  
+
+ARRIVAL DATA
+Active Arrivals: 10
+site  phase     time             wt   calc  residual    dist  travTime  res/tt azim depart   AoI 
+ABM5Y   i+P  0510 58.59 ±  0.0  4.0   58.55     0.05     5.44    1.98    2.564 107° 57.56° 147.56°
+ABM5Y     S  0510 59.83 ±  0.0  2.9   59.82     0.02     5.44    3.22    0.495 107° 57.90° 147.90°
+ABM4Y   i-P  0510 58.57 ±  0.0  4.0   58.59    -0.01     6.28    1.96   -0.661 214° 52.98° 142.98°
+ABM4Y    iS  0510 59.87 ±  0.0  4.0   59.90    -0.02     6.28    3.26   -0.565 214° 53.35° 143.35°
+ABM2Y   i+P  0510 58.95 ±  0.0  3.9   58.99    -0.03     9.19    2.34   -1.475  19° 42.72° 132.72°
+ABM2Y    iS  0511 00.55 ±  0.0  3.9   60.57    -0.02     9.19    3.94   -0.418  19° 43.24° 133.24°
+ABM3Y    eP  0510 59.02 ±  0.0  1.5   59.01     0.01     9.82    2.41    0.437 262° 39.55° 129.55°
+ABM3Y    iS  0511 00.58 ±  0.0  4.0   60.60    -0.02     9.82    3.97   -0.427 262° 40.05° 130.05°
+ABM1Y    iP  0510 59.40 ±  0.0  2.9   59.42    -0.02    12.50    2.79   -0.783 297° 32.96° 122.96°
+ABM1Y     S  0511 01.38 ±  0.0  2.9   61.28     0.10    12.50    4.76    2.020 297° 33.54° 123.54°
+
+MAGNITUDE DATA
+MLv             peak(um)     dist
+MLv 1.7 ABM2Y     0.330        9.19
+
+Mean:               1.69
+Standard Deviation: 0.00
+Standard Error:     0.00
+Num values:         1
+
+MLv=log(A*2080)+log(D)+0.00301*D+0.7
+
+Assign:  MLv 1.7  UoM
+
+Imax:       1
+

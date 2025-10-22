@@ -1,0 +1,47 @@
+EARTHQUAKE LOCATION                          Printed on 2024-01-04 0106 UTC
+
+EQ Date UTC:    2023-11-09 1522 57.19 ±  0.06
+EQ Date Local:  2023-11-09 1522 57.19 ±  0.06
+Place:          W of Apollo Bay
+Magnitude:      MLv 0.0
+
+Longitude:  143.55492  ±    0.219 km
+Latitude:   -38.72047  ±    0.152 km
+Depth:        8.82  ±    0.33 km
+ (Constrained)
+
+Arrivals:   6/6                 StdDev:  0.009    Sites:    3/3
+Nearest:      4.8 km (ABM5Y)     Gap:    152.3°    Quality:  M   Accuracy:   C
+SemiMajor:  0.0000 km           SemiMinor: 0.0000 km   Azimuth: 0.0000°
+
+Run:      UoM    1               Run by: AJ        Run Date: 2024-01-04 0105 UTC
+                            Earth Model: Vic5A   
+
+ARRIVAL DATA
+Active Arrivals: 6
+site  phase     time             wt   calc  residual    dist  travTime  res/tt azim depart   AoI 
+ABM5Y   i+P  1522 59.03 ±  0.0  4.0   59.03     0.00     4.83    1.84    0.113  98° 59.83° 149.83°
+ABM5Y     S  1523 00.24 ±  0.0  2.9   60.25    -0.00     4.83    3.05   -0.076  98° 60.16° 150.16°
+ABM4Y     P  1522 59.10 ±  0.0  1.0   59.09     0.01     5.85    1.91    0.688 223° 54.06° 144.06°
+ABM4Y     S  1523 00.34 ±  0.0  2.9   60.34    -0.00     5.85    3.15   -0.031 223° 54.43° 144.43°
+ABM2Y     P  1522 59.58 ±  0.0  1.0   59.63    -0.05     9.92    2.39   -1.913  15° 39.27° 129.27°
+ABM2Y     S  1523 01.25 ±  0.0  2.9   61.25     0.00     9.92    4.06    0.084  15° 39.84° 129.84°
+
+MAGNITUDE DATA
+MLv             peak(um)     dist
+MLv -0.1 ABM5Y     0.008        4.83
+MLv -0.0 ABM2Y     0.006        9.92
+MLv 0.1 ABM3Y     0.009       10.16
+MLv 0.1 ABM1Y     0.006       13.29
+
+Mean:               0.02
+Standard Deviation: 0.09
+Standard Error:     0.04
+Num values:         4
+
+MLv=log(A*2080)+log(D)+0.00301*D+0.7
+
+Assign:  MLv 0.0  UoM
+
+Imax:       1
+
